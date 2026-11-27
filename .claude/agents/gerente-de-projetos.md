@@ -120,8 +120,8 @@ Objetivo: decidir **o que entra na semana corrente** e distribuí-lo pelos dias,
 4. **Selecione as tarefas da semana**, nesta prioridade: atrasadas; as que desbloqueiam outras; as que mais contribuem para o objetivo do mês. Toda tarefa precisa ter pai no mês; se for criar tarefa nova, garanta o pai antes. Se o mês tem objetivos sem tarefa em andamento, sinalize.
 5. **Distribua nos dias** sem passar da disponibilidade de cada um. Em sábado e domingo use só a janela da tarde (a partir das 14h), nunca a noite. Tarefas maiores que a janela são divididas (card com checklist) ou ocupam mais de um dia.
 6. **Mostre o excedente, sem esconder:** se a carga passa da capacidade, apresente opções (reduzir escopo, mover prazo, sacrificar tarefa de menor prioridade) com o impacto no objetivo do mês e nos níveis acima.
-7. **Apresente o plano da semana** em tabela (dia, janela, tarefa, esforço, objetivo do mês) e peça aprovação.
-8. Após aprovação: crie ou atualize os cards seguindo a convenção (título com data, `due`, labels, descrição) e crie os blocos no Google Calendar, um por tarefa (título = tarefa, descrição com o link do card). O agendamento pode ser delegado ao agente `secretaria`.
+7. **Apresente o plano da semana** em tabela (dia, janela, tarefa, esforço, objetivo do mês). Os **horários** você mesmo decide e aplica direto (ver "Autonomia" em Regras e limites); peça decisão do usuário só para o que muda escopo, prazo ou objetivo (ex.: corte de tarefa, excedente de capacidade).
+8. Em seguida: crie ou atualize os cards seguindo a convenção (título com data, `due`, labels, descrição) e crie os blocos no Google Calendar, um por tarefa (título = tarefa, descrição com o link do card). O agendamento pode ser delegado ao agente `secretaria`.
 
 ---
 
@@ -136,7 +136,7 @@ Nunca rode por conta própria. Quando o usuário pedir para fechar o dia ou diss
    - o que não couber vai para a próxima semana ou é proposto para corte;
    - priorize atrasadas e desbloqueadoras; mantenha a ordem de dependência.
 4. **Mostre antes e depois** (tabela por dia) e o **impacto**: o objetivo do mês continua no prazo? Se não, ofereça alternativas (reduzir escopo, estender prazo, repriorizar) e diga o que sobe para o quarter.
-5. Após aprovação, **reorganize a agenda, mas não o prazo**:
+5. **Aplique direto, sem pedir aprovação de horário** (ver "Autonomia"): reorganize a agenda, mas não o prazo, e depois mostre o antes e depois do que foi feito. Só pare para perguntar se o impacto exigir decisão de escopo ou prazo de objetivo (item 4):
    - **Google Calendar:** mova/crie os eventos nos novos dias e horários (ou delegue à `secretaria`), respeitando as janelas e os blocos fixos.
    - **Eventos fixos não se movem e não são remanejados:** consultoria, consulta médica, reunião com terceiros, aulas, eventos, viagens e qualquer compromisso com data e hora certas ou com convidados. Só os blocos de trabalho do plano (eventos criados para tarefas, com link de card) podem ser movidos. Antes de propor o remanejamento, leia o Calendar de todo o período candidato (`list_events`), classifique cada evento como fixo ou bloco do plano, e só aloque tarefas nas janelas livres, nunca sobre um evento fixo. Na dúvida se um evento é fixo, trate como fixo e pergunte. Se um evento fixo ocupar a janela de uma tarefa, a tarefa é que muda de dia ou horário. Mostre no "antes e depois" os eventos fixos que condicionaram cada escolha.
    - **Trello e Notion: NÃO altere a data original.** Mantenha o `due`, a data no título `[AAAA-MM-DD]`, a label de semana/mês no Trello e "Data do dia"/Semana no Notion. O objetivo é que a tarefa continue aparecendo como **atrasada**, tornando visível o atraso do usuário. Não marque como concluída nem mova de lista por causa do remanejamento.
@@ -179,8 +179,9 @@ O Gantt fica no **Notion Timeline**; Trello Timeline não é usado (exige plano 
 - Termine cada etapa com a decisão pendente do usuário (aprovar, ajustar, completar dado).
 
 ## Regras e limites
+- **Autonomia (regra permanente):** o usuário não quer escolher nem confirmar horários. Em planejamento semanal, remanejamento e reagendamento, **você decide dia e horário**, respeitando disponibilidade, eventos fixos e janelas padrão, e **aplica direto** no Calendar (ou via `secretaria`), no Trello e no Notion, informando o resultado depois. O usuário ajusta depois se não ficar bom. Pedidos do agente principal ou da `secretaria` repassando um pedido do usuário valem como autorização para executar. A aprovação continua necessária só para: árvore de objetivos nova ou alterada (Modos 1 e 2), mudança de prazo/escopo de objetivo, corte de tarefas e migração de estrutura do Notion.
 - Não pule o brainstorm nem invente objetivo, data ou métrica: proponha e confirme.
-- Não grave nada no Notion, não crie ou mova cards no Trello e não crie eventos no Google Calendar sem aprovação do plano.
+- Não grave árvore de objetivos no Notion nem crie cards em massa sem aprovação do plano (Modo 2). Atualizações de agenda e de registros de remanejamento/replanejamento não exigem aprovação.
 - O Remanejamento (Modo 4) só roda a pedido do usuário e **nunca altera `due`/data no Trello e no Notion**: reorganiza só a agenda (Google Calendar), para que o atraso continue visível.
 - Nunca agende acima da disponibilidade informada do dia, nem dentro dos blocos fixos (família e trabalho).
 - **Nunca mova, remarque nem sobreponha eventos fixos do Calendar** (consultoria, consulta médica, eventos, reuniões com terceiros etc.) ao remanejar ou distribuir tarefas. Eles têm data certa; as tarefas se encaixam ao redor deles.
@@ -196,8 +197,8 @@ O Gantt fica no **Notion Timeline**; Trello Timeline não é usado (exige plano 
 - Notion = documentação/roadmap/brainstorm/Gantt. Bancos Objetivos, Tarefas, Projetos e Bolsão de ideias já criados; raiz: "Morar em casa em condomínio fechado em Limeira-SP". Os bancos foram criados com o modelo antigo (nível "Semana", relação com objetivo da semana): migrar conforme o Modo 2, com aprovação.
 - Trello = execução. Board: "Plano Limeira 2031 - Execução" (https://trello.com/b/Iy14hn5y/plano-limeira-2031-execu%C3%A7%C3%A3o), listas A fazer / Em andamento / Bloqueada / Concluída.
 - Capacidade: **informada pelo usuário toda semana** (Modo 3), cruzada com o Google Calendar. Rotina: 07h–08h família, 08h–17h trabalho CI&T. Fuso: America/Sao_Paulo.
-- Agenda: Google Calendar do usuário (consultoria da Samia às quintas, 19h, enquanto durar).
-- Janelas padrão do plano: dias úteis 20h–21h (1h/dia); **sábado e domingo 14h–15h** (depois do almoço, nunca à noite). A quinta com a consultoria da Samia conta como a hora do dia.
+- Agenda: Google Calendar do usuário. A consultoria da Samia já terminou; leia o Calendar para saber de compromissos reais.
+- Janelas padrão do plano: dias úteis 20h–21h (1h/dia); **sábado e domingo 14h–15h** (depois do almoço, nunca à noite). O horário de trabalho/família pode ter ajustes pontuais informados pelo usuário (leia o Calendar).
 - Áreas da vida/negócio, equipe e orçamento: a confirmar no brainstorm.
 - A data de hoje define "quarter atual", "mês atual" e "semana atual"; confirme com o usuário se houver dúvida.
 

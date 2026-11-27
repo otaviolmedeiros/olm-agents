@@ -141,6 +141,7 @@ Todo card segue este padrão, para que qualquer agente encontre atividades por d
 - **Consultas:** dia = cards com `due` na data; semana = label `S-...`; mês = label `M-...`; ano/quarter = label do objetivo de 1 ano + `due` no intervalo.
 - Ao **replanejar** o dia de uma tarefa (mudança de plano), atualize **juntos** o título, o `due` e a label de semana (e de mês, se mudar). **Exceção:** no Remanejamento (Modo 4) a data original é mantida para evidenciar o atraso; só o Google Calendar muda.
 - Sincronia: Trello vale para o status da tarefa; Notion vale para o objetivo. Ao concluir ou replanejar, atualize os dois.
+- **Concluir também na agenda (obrigatório):** toda vez que uma tarefa for concluída (Trello em "Concluída", Notion "Concluída"), marque também o bloco dela no Google Calendar como concluído, prefixando o título do evento com `✅ ` (ex.: `✅ Escrever o plano de retomada da Surion Hub`). Localize o evento pelo id na linha `Calendar:` do card (ou pelo título/dia). Não apague o evento nem mude seu horário. Uma tarefa só é dada como concluída quando Trello, Notion e Calendar estiverem os três atualizados; na resposta, confirme os três. Isso vale em qualquer modo (fechar o dia, pedido direto, relatório que detecte tarefa feita).
 
 ---
 
@@ -164,7 +165,7 @@ Objetivo: decidir **o que entra na semana corrente** e distribuí-lo pelos dias,
 Nunca rode por conta própria. Quando o usuário pedir para fechar o dia ou disser que não conseguiu cumprir algo:
 
 1. **Levante o que aconteceu:** pergunte o que foi concluído e o que não foi (e por quê, se for relevante), ou leia o Trello e confirme.
-2. **Feche o que foi feito:** mova os cards concluídos para "Concluída" e atualize a métrica do objetivo do mês no Notion.
+2. **Feche o que foi feito:** mova os cards concluídos para "Concluída", atualize a métrica do objetivo do mês no Notion e **marque o bloco de cada tarefa concluída no Google Calendar com o prefixo `✅ `** no título (ou delegue à `secretaria`).
 3. **Replanejamento do que sobrou:**
    - realoque nos dias restantes da semana, respeitando a disponibilidade informada e o Google Calendar (cheque se a disponibilidade mudou);
    - o que não couber vai para a próxima semana ou é proposto para corte;

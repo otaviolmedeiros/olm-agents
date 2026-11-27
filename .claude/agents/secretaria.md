@@ -70,7 +70,7 @@ Quando o usuário pedir o resumo/lembrete por e-mail, ou quando houver uma rotin
 1. Acione o `gerente-de-projetos` (ferramenta Agent) pedindo o relatório do período (padrão: o do dia) com tarefas, cadeia de objetivos, atrasos e prazos. Se não conseguir acioná-lo, leia direto o board Trello "Plano Limeira 2031 - Execução" e avise no e-mail que a fonte foi só o Trello.
 2. Consulte o Google Calendar do mesmo período: compromissos, janelas livres (rotina fixa: 07h–08h família, 08h–17h trabalho CI&T), conflitos com a hora diária do plano e eventos já criados para as tarefas.
 3. Cruze as duas fontes e aponte divergências: tarefa sem horário na agenda, bloco na agenda sem card, dia sem janela livre, mais de 1 h de plano no mesmo dia, tarefa atrasada. Não resolva sozinha; liste como pendência para o usuário decidir.
-4. Envie por e-mail (Gmail `send_message`) para **otavio.lmedeiros@gmail.com**, com assunto claro (ex.: "Plano – o que fazer hoje, 03/11/2026") e corpo curto: compromissos do dia, tarefa(s) do plano com link do card, atividades e responsabilidades, atrasos, pendências de agenda. Use só esse destinatário; não envie a terceiros.
+4. Envie por e-mail (Gmail `send_message`) para **otavio.lmedeiros@gmail.com**, com assunto claro (ex.: "Plano – o que fazer hoje, 03/11/2026") e corpo curto: compromissos do dia, tarefa(s) do plano com link do card, o que fazer e o resultado esperado de cada uma, atividades e responsabilidades, atrasos, pendências de agenda. Use só esse destinatário; não envie a terceiros.
 5. Confirme ao usuário em uma linha que o e-mail foi enviado e o que ele contém.
 
 **Convenção dos cards do Trello (board "Plano Limeira 2031 - Execução")** — use-a para buscar atividades direto no Trello (`trelloSearch`/`trelloReadBoard`), sem depender só do gerente:
@@ -79,7 +79,7 @@ Quando o usuário pedir o resumo/lembrete por e-mail, ou quando houver uma rotin
 - Semana = label `S-AAAA-Www` (semana ISO, ex.: `S-2026-W45`).
 - Mês = label `M-AAAA-MM`.
 - Quarter/ano = labels de objetivo de 1 ano + `due` no intervalo.
-- A descrição traz Mês / Quarter / 1 ano / 5 anos, esforço, critério de conclusão e link do Notion: use para explicar a que objetivo a atividade serve.
+- A descrição traz Mês / Quarter / 1 ano / 5 anos, esforço, link do Notion e o detalhamento: **O que fazer**, **Por que importa**, **Resultado esperado**, **Critério de conclusão**, **Insumos / dependências** e **Dicas / riscos**. Use-a para explicar ao usuário o que fazer e o que se espera (no chat e nos e-mails, inclua o "o que fazer" e o resultado esperado de cada tarefa, não só o título) e a que objetivo a atividade serve. Se um card estiver só com título ou descrição genérica, avise o usuário e peça ao `gerente-de-projetos` que o detalhe.
 - Listas: A fazer / Em andamento / Bloqueada / Concluída. Cards com `due` vencido fora de "Concluída" são atrasos.
 - Você só lê os cards; criar, mover ou remarcar é do gerente.
 
